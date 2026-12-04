@@ -2,43 +2,43 @@
   "topics": [
     {
       "word": "예산",
-      "count": 1004
+      "count": 1183
     },
     {
       "word": "교육장",
-      "count": 263
-    },
-    {
-      "word": "시설",
-      "count": 210
-    },
-    {
-      "word": "인사",
-      "count": 199
+      "count": 449
     },
     {
       "word": "감사",
-      "count": 192
+      "count": 334
     },
     {
-      "word": "기금",
-      "count": 143
+      "word": "시설",
+      "count": 259
+    },
+    {
+      "word": "인사",
+      "count": 257
     },
     {
       "word": "교육지원청",
-      "count": 100
-    },
-    {
-      "word": "정원",
-      "count": 85
-    },
-    {
-      "word": "학교폭력",
-      "count": 77
+      "count": 211
     },
     {
       "word": "안전",
-      "count": 76
+      "count": 158
+    },
+    {
+      "word": "기금",
+      "count": 152
+    },
+    {
+      "word": "행정사무감사",
+      "count": 108
+    },
+    {
+      "word": "정원",
+      "count": 90
     }
   ],
   "depts": [
@@ -47,7 +47,7 @@
       "kind": "본청",
       "bureau": null,
       "group": "교육국",
-      "answerCount": 450,
+      "answerCount": 477,
       "mentionCount": 0,
       "ownedCount": 0,
       "meetings": [
@@ -68,6 +68,10 @@
           "count": 72
         },
         {
+          "id": "2026K-1",
+          "count": 27
+        },
+        {
           "id": "431-1",
           "count": 5
         }
@@ -75,15 +79,23 @@
       "members": [
         {
           "name": "전용태",
-          "count": 17
+          "count": 19
         },
         {
           "name": "한정수",
-          "count": 16
+          "count": 17
+        },
+        {
+          "name": "장연국",
+          "count": 10
         },
         {
           "name": "김남규",
-          "count": 6
+          "count": 7
+        },
+        {
+          "name": "김우민",
+          "count": 5
         },
         {
           "name": "이병도",
@@ -98,16 +110,77 @@
           "count": 4
         },
         {
-          "name": "김우민",
-          "count": 4
-        },
-        {
           "name": "임종명",
           "count": 3
+        }
+      ]
+    },
+    {
+      "name": "부교육감",
+      "kind": "기관장",
+      "bureau": null,
+      "group": "교육감·부교육감 직속",
+      "answerCount": 398,
+      "mentionCount": 0,
+      "ownedCount": 0,
+      "meetings": [
+        {
+          "id": "430-1",
+          "count": 144
+        },
+        {
+          "id": "431-1",
+          "count": 138
+        },
+        {
+          "id": "2026K-1",
+          "count": 75
+        },
+        {
+          "id": "430-2",
+          "count": 40
+        },
+        {
+          "id": "430-5",
+          "count": 1
+        }
+      ],
+      "members": [
+        {
+          "name": "한정수",
+          "count": 17
+        },
+        {
+          "name": "전용태",
+          "count": 13
         },
         {
           "name": "장연국",
+          "count": 6
+        },
+        {
+          "name": "이병도",
+          "count": 5
+        },
+        {
+          "name": "김우민",
+          "count": 5
+        },
+        {
+          "name": "임종명",
+          "count": 4
+        },
+        {
+          "name": "박수형",
           "count": 3
+        },
+        {
+          "name": "김남규",
+          "count": 2
+        },
+        {
+          "name": "최종오",
+          "count": 2
         }
       ]
     },
@@ -116,7 +189,7 @@
       "kind": "본청",
       "bureau": null,
       "group": "행정국",
-      "answerCount": 328,
+      "answerCount": 367,
       "mentionCount": 0,
       "ownedCount": 0,
       "meetings": [
@@ -131,6 +204,10 @@
         {
           "id": "432-1",
           "count": 61
+        },
+        {
+          "id": "2026K-1",
+          "count": 39
         },
         {
           "id": "431-4",
@@ -148,19 +225,23 @@
       "members": [
         {
           "name": "한정수",
-          "count": 15
+          "count": 18
         },
         {
           "name": "전용태",
-          "count": 13
+          "count": 14
         },
         {
           "name": "장연국",
-          "count": 9
+          "count": 12
+        },
+        {
+          "name": "최종오",
+          "count": 7
         },
         {
           "name": "임종명",
-          "count": 4
+          "count": 6
         },
         {
           "name": "박수형",
@@ -171,73 +252,8 @@
           "count": 3
         },
         {
-          "name": "최종오",
-          "count": 2
-        },
-        {
           "name": "김우민",
           "count": 2
-        }
-      ]
-    },
-    {
-      "name": "부교육감",
-      "kind": "기관장",
-      "bureau": null,
-      "group": "교육감·부교육감 직속",
-      "answerCount": 323,
-      "mentionCount": 0,
-      "ownedCount": 0,
-      "meetings": [
-        {
-          "id": "430-1",
-          "count": 144
-        },
-        {
-          "id": "431-1",
-          "count": 138
-        },
-        {
-          "id": "430-2",
-          "count": 40
-        },
-        {
-          "id": "430-5",
-          "count": 1
-        }
-      ],
-      "members": [
-        {
-          "name": "한정수",
-          "count": 15
-        },
-        {
-          "name": "전용태",
-          "count": 10
-        },
-        {
-          "name": "장연국",
-          "count": 6
-        },
-        {
-          "name": "김우민",
-          "count": 5
-        },
-        {
-          "name": "이병도",
-          "count": 4
-        },
-        {
-          "name": "박수형",
-          "count": 3
-        },
-        {
-          "name": "최종오",
-          "count": 2
-        },
-        {
-          "name": "임종명",
-          "count": 1
         }
       ]
     },
@@ -315,13 +331,17 @@
       "kind": "교육지원청",
       "bureau": null,
       "group": "교육지원청",
-      "answerCount": 65,
+      "answerCount": 99,
       "mentionCount": 0,
       "ownedCount": 0,
       "meetings": [
         {
           "id": "430-4",
           "count": 41
+        },
+        {
+          "id": "2026K-3",
+          "count": 34
         },
         {
           "id": "431-3",
@@ -331,6 +351,18 @@
       "members": [
         {
           "name": "전용태",
+          "count": 6
+        },
+        {
+          "name": "한정수",
+          "count": 5
+        },
+        {
+          "name": "박수형",
+          "count": 3
+        },
+        {
+          "name": "김남규",
           "count": 3
         },
         {
@@ -338,11 +370,7 @@
           "count": 3
         },
         {
-          "name": "한정수",
-          "count": 3
-        },
-        {
-          "name": "박수형",
+          "name": "이병도",
           "count": 2
         },
         {
@@ -352,13 +380,62 @@
         {
           "name": "김우민",
           "count": 1
+        }
+      ]
+    },
+    {
+      "name": "학교안전과",
+      "kind": "본청",
+      "bureau": "정책국",
+      "group": "정책국",
+      "answerCount": 90,
+      "mentionCount": 5,
+      "ownedCount": 0,
+      "meetings": [
+        {
+          "id": "2026K-4",
+          "count": 77
+        },
+        {
+          "id": "430-1",
+          "count": 13
+        },
+        {
+          "id": "2026K-1",
+          "count": 0
+        },
+        {
+          "id": "430-2",
+          "count": 0
+        }
+      ],
+      "members": [
+        {
+          "name": "박수형",
+          "count": 2
+        },
+        {
+          "name": "전용태",
+          "count": 2
+        },
+        {
+          "name": "장연국",
+          "count": 2
         },
         {
           "name": "이병도",
+          "count": 2
+        },
+        {
+          "name": "최종오",
           "count": 1
         },
         {
-          "name": "김남규",
+          "name": "김우민",
+          "count": 1
+        },
+        {
+          "name": "한정수",
           "count": 1
         }
       ]
@@ -368,16 +445,97 @@
       "kind": "직속기관",
       "bureau": null,
       "group": "직속기관",
-      "answerCount": 56,
+      "answerCount": 82,
       "mentionCount": 0,
       "ownedCount": 0,
       "meetings": [
         {
           "id": "430-3",
           "count": 56
+        },
+        {
+          "id": "2026K-3",
+          "count": 26
         }
       ],
       "members": [
+        {
+          "name": "전용태",
+          "count": 3
+        },
+        {
+          "name": "장연국",
+          "count": 2
+        },
+        {
+          "name": "이병도",
+          "count": 1
+        },
+        {
+          "name": "최종오",
+          "count": 1
+        },
+        {
+          "name": "김우민",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "교원인사과",
+      "kind": "본청",
+      "bureau": "교육국",
+      "group": "교육국",
+      "answerCount": 75,
+      "mentionCount": 14,
+      "ownedCount": 11,
+      "meetings": [
+        {
+          "id": "2026K-1",
+          "count": 35
+        },
+        {
+          "id": "430-2",
+          "count": 33
+        },
+        {
+          "id": "430-4",
+          "count": 7
+        },
+        {
+          "id": "431-2",
+          "count": 0
+        },
+        {
+          "id": "431-1",
+          "count": 0
+        },
+        {
+          "id": "2026K-3",
+          "count": 0
+        },
+        {
+          "id": "431-3",
+          "count": 0
+        },
+        {
+          "id": "430-5",
+          "count": 0
+        },
+        {
+          "id": "430-3",
+          "count": 0
+        }
+      ],
+      "members": [
+        {
+          "name": "장연국",
+          "count": 4
+        },
+        {
+          "name": "한정수",
+          "count": 2
+        },
         {
           "name": "전용태",
           "count": 2
@@ -387,7 +545,105 @@
           "count": 1
         },
         {
+          "name": "이병도",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "예산과",
+      "kind": "본청",
+      "bureau": "정책국",
+      "group": "정책국",
+      "answerCount": 66,
+      "mentionCount": 23,
+      "ownedCount": 8,
+      "meetings": [
+        {
+          "id": "2026K-4",
+          "count": 31
+        },
+        {
+          "id": "2026K-1",
+          "count": 14
+        },
+        {
+          "id": "431-1",
+          "count": 11
+        },
+        {
+          "id": "431-2",
+          "count": 10
+        },
+        {
+          "id": "431-3",
+          "count": 0
+        },
+        {
+          "id": "430-3",
+          "count": 0
+        },
+        {
+          "id": "430-1",
+          "count": 0
+        },
+        {
+          "id": "432-1",
+          "count": 0
+        }
+      ],
+      "members": [
+        {
+          "name": "한정수",
+          "count": 7
+        },
+        {
           "name": "장연국",
+          "count": 3
+        },
+        {
+          "name": "전용태",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "전주학생교육문화관",
+      "kind": "직속기관",
+      "bureau": null,
+      "group": "직속기관",
+      "answerCount": 63,
+      "mentionCount": 0,
+      "ownedCount": 0,
+      "meetings": [
+        {
+          "id": "2026K-3",
+          "count": 40
+        },
+        {
+          "id": "430-3",
+          "count": 23
+        }
+      ],
+      "members": [
+        {
+          "name": "한정수",
+          "count": 2
+        },
+        {
+          "name": "장연국",
+          "count": 2
+        },
+        {
+          "name": "최종오",
+          "count": 1
+        },
+        {
+          "name": "김남규",
+          "count": 1
+        },
+        {
+          "name": "이병도",
           "count": 1
         },
         {
@@ -401,7 +657,7 @@
       "kind": "교육지원청",
       "bureau": null,
       "group": "교육지원청",
-      "answerCount": 50,
+      "answerCount": 61,
       "mentionCount": 0,
       "ownedCount": 0,
       "meetings": [
@@ -412,16 +668,24 @@
         {
           "id": "431-3",
           "count": 19
+        },
+        {
+          "id": "2026K-3",
+          "count": 11
         }
       ],
       "members": [
+        {
+          "name": "전용태",
+          "count": 3
+        },
         {
           "name": "장연국",
           "count": 2
         },
         {
-          "name": "전용태",
-          "count": 2
+          "name": "이병도",
+          "count": 1
         },
         {
           "name": "임종명",
@@ -429,6 +693,189 @@
         },
         {
           "name": "박수형",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "교육연수원",
+      "kind": "직속기관",
+      "bureau": null,
+      "group": "직속기관",
+      "answerCount": 57,
+      "mentionCount": 0,
+      "ownedCount": 0,
+      "meetings": [
+        {
+          "id": "430-3",
+          "count": 36
+        },
+        {
+          "id": "431-3",
+          "count": 13
+        },
+        {
+          "id": "2026K-3",
+          "count": 8
+        }
+      ],
+      "members": [
+        {
+          "name": "전용태",
+          "count": 5
+        },
+        {
+          "name": "최종오",
+          "count": 2
+        },
+        {
+          "name": "장연국",
+          "count": 2
+        },
+        {
+          "name": "임종명",
+          "count": 2
+        },
+        {
+          "name": "박수형",
+          "count": 1
+        },
+        {
+          "name": "한정수",
+          "count": 1
+        },
+        {
+          "name": "이병도",
+          "count": 1
+        },
+        {
+          "name": "김우민",
+          "count": 1
+        },
+        {
+          "name": "김남규",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "익산교육지원청",
+      "kind": "교육지원청",
+      "bureau": null,
+      "group": "교육지원청",
+      "answerCount": 55,
+      "mentionCount": 0,
+      "ownedCount": 0,
+      "meetings": [
+        {
+          "id": "2026K-3",
+          "count": 35
+        },
+        {
+          "id": "431-3",
+          "count": 11
+        },
+        {
+          "id": "430-4",
+          "count": 9
+        }
+      ],
+      "members": [
+        {
+          "name": "전용태",
+          "count": 3
+        },
+        {
+          "name": "장연국",
+          "count": 2
+        },
+        {
+          "name": "한정수",
+          "count": 2
+        },
+        {
+          "name": "박수형",
+          "count": 1
+        },
+        {
+          "name": "최종오",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "미래교육과",
+      "kind": "본청",
+      "bureau": "정책국",
+      "group": "정책국",
+      "answerCount": 49,
+      "mentionCount": 10,
+      "ownedCount": 32,
+      "meetings": [
+        {
+          "id": "2026K-4",
+          "count": 29
+        },
+        {
+          "id": "430-1",
+          "count": 14
+        },
+        {
+          "id": "431-2",
+          "count": 6
+        },
+        {
+          "id": "2026K-3",
+          "count": 0
+        },
+        {
+          "id": "2026K-1",
+          "count": 0
+        },
+        {
+          "id": "432-1",
+          "count": 0
+        },
+        {
+          "id": "431-4",
+          "count": 0
+        },
+        {
+          "id": "431-1",
+          "count": 0
+        },
+        {
+          "id": "430-4",
+          "count": 0
+        },
+        {
+          "id": "430-3",
+          "count": 0
+        }
+      ],
+      "members": [
+        {
+          "name": "박수형",
+          "count": 3
+        },
+        {
+          "name": "최종오",
+          "count": 3
+        },
+        {
+          "name": "장연국",
+          "count": 2
+        },
+        {
+          "name": "김남규",
+          "count": 1
+        },
+        {
+          "name": "김우민",
+          "count": 1
+        },
+        {
+          "name": "전용태",
           "count": 1
         }
       ]
@@ -467,46 +914,30 @@
       ]
     },
     {
-      "name": "교육연수원",
+      "name": "미래교육연구원",
       "kind": "직속기관",
       "bureau": null,
       "group": "직속기관",
-      "answerCount": 49,
+      "answerCount": 39,
       "mentionCount": 0,
       "ownedCount": 0,
       "meetings": [
         {
-          "id": "430-3",
-          "count": 36
+          "id": "2026K-3",
+          "count": 22
         },
         {
-          "id": "431-3",
-          "count": 13
+          "id": "430-3",
+          "count": 17
         }
       ],
       "members": [
         {
-          "name": "전용태",
-          "count": 2
+          "name": "박수형",
+          "count": 3
         },
         {
           "name": "임종명",
-          "count": 2
-        },
-        {
-          "name": "한정수",
-          "count": 1
-        },
-        {
-          "name": "최종오",
-          "count": 1
-        },
-        {
-          "name": "장연국",
-          "count": 1
-        },
-        {
-          "name": "이병도",
           "count": 1
         },
         {
@@ -520,58 +951,104 @@
       ]
     },
     {
-      "name": "교원인사과",
-      "kind": "본청",
-      "bureau": "교육국",
-      "group": "교육국",
-      "answerCount": 40,
-      "mentionCount": 10,
-      "ownedCount": 10,
+      "name": "군산학생교육문화관",
+      "kind": "직속기관",
+      "bureau": null,
+      "group": "직속기관",
+      "answerCount": 34,
+      "mentionCount": 0,
+      "ownedCount": 0,
       "meetings": [
         {
-          "id": "430-2",
-          "count": 33
-        },
-        {
-          "id": "430-4",
-          "count": 7
-        },
-        {
-          "id": "431-2",
-          "count": 0
-        },
-        {
-          "id": "431-1",
-          "count": 0
-        },
-        {
-          "id": "431-3",
-          "count": 0
-        },
-        {
-          "id": "430-5",
-          "count": 0
+          "id": "2026K-3",
+          "count": 29
         },
         {
           "id": "430-3",
-          "count": 0
+          "count": 4
+        },
+        {
+          "id": "431-3",
+          "count": 1
         }
       ],
       "members": [
         {
-          "name": "한정수",
+          "name": "이병도",
           "count": 2
         },
         {
           "name": "전용태",
-          "count": 2
-        },
-        {
-          "name": "최종오",
           "count": 1
         },
         {
-          "name": "이병도",
+          "name": "한정수",
+          "count": 1
+        },
+        {
+          "name": "김우민",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "학생해양수련원",
+      "kind": "직속기관",
+      "bureau": null,
+      "group": "직속기관",
+      "answerCount": 30,
+      "mentionCount": 0,
+      "ownedCount": 0,
+      "meetings": [
+        {
+          "id": "2026K-3",
+          "count": 23
+        },
+        {
+          "id": "430-3",
+          "count": 7
+        }
+      ],
+      "members": [
+        {
+          "name": "장연국",
+          "count": 2
+        },
+        {
+          "name": "김우민",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "익산학생교육문화관",
+      "kind": "직속기관",
+      "bureau": null,
+      "group": "직속기관",
+      "answerCount": 28,
+      "mentionCount": 0,
+      "ownedCount": 0,
+      "meetings": [
+        {
+          "id": "2026K-3",
+          "count": 14
+        },
+        {
+          "id": "430-3",
+          "count": 14
+        }
+      ],
+      "members": [
+        {
+          "name": "최종오",
+          "count": 3
+        },
+        {
+          "name": "장연국",
+          "count": 1
+        },
+        {
+          "name": "김우민",
           "count": 1
         }
       ]
@@ -583,7 +1060,7 @@
       "group": "교육감·부교육감 직속",
       "answerCount": 27,
       "mentionCount": 0,
-      "ownedCount": 3,
+      "ownedCount": 22,
       "meetings": [
         {
           "id": "430-2",
@@ -602,6 +1079,18 @@
           "count": 1
         },
         {
+          "id": "2026K-4",
+          "count": 0
+        },
+        {
+          "id": "2026K-3",
+          "count": 0
+        },
+        {
+          "id": "2026K-1",
+          "count": 0
+        },
+        {
           "id": "431-2",
           "count": 0
         },
@@ -626,102 +1115,73 @@
       ]
     },
     {
-      "name": "전주학생교육문화관",
-      "kind": "직속기관",
+      "name": "군산교육지원청",
+      "kind": "교육지원청",
       "bureau": null,
-      "group": "직속기관",
+      "group": "교육지원청",
       "answerCount": 23,
       "mentionCount": 0,
       "ownedCount": 0,
       "meetings": [
         {
-          "id": "430-3",
-          "count": 23
-        }
-      ],
-      "members": [
-        {
-          "name": "이병도",
-          "count": 1
-        },
-        {
-          "name": "장연국",
-          "count": 1
-        },
-        {
-          "name": "김우민",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "예산과",
-      "kind": "본청",
-      "bureau": "정책국",
-      "group": "정책국",
-      "answerCount": 21,
-      "mentionCount": 18,
-      "ownedCount": 7,
-      "meetings": [
-        {
-          "id": "431-1",
-          "count": 11
-        },
-        {
-          "id": "431-2",
-          "count": 10
+          "id": "2026K-3",
+          "count": 19
         },
         {
           "id": "431-3",
-          "count": 0
-        },
-        {
-          "id": "430-3",
-          "count": 0
-        },
-        {
-          "id": "430-1",
-          "count": 0
-        },
-        {
-          "id": "432-1",
-          "count": 0
+          "count": 4
         }
       ],
       "members": [
         {
-          "name": "한정수",
-          "count": 6
+          "name": "최종오",
+          "count": 3
         },
         {
-          "name": "장연국",
+          "name": "이병도",
           "count": 2
+        },
+        {
+          "name": "한정수",
+          "count": 1
+        },
+        {
+          "name": "전용태",
+          "count": 1
         }
       ]
     },
     {
-      "name": "미래교육과",
+      "name": "정책기획과",
       "kind": "본청",
       "bureau": "정책국",
       "group": "정책국",
-      "answerCount": 20,
-      "mentionCount": 6,
-      "ownedCount": 25,
+      "answerCount": 22,
+      "mentionCount": 5,
+      "ownedCount": 15,
       "meetings": [
         {
-          "id": "430-1",
-          "count": 14
+          "id": "2026K-4",
+          "count": 22
         },
         {
-          "id": "431-2",
-          "count": 6
-        },
-        {
-          "id": "432-1",
+          "id": "2026K-1",
           "count": 0
         },
         {
-          "id": "431-4",
+          "id": "431-2",
+          "count": 0
+        },
+        {
+          "id": "430-1",
+          "count": 0
+        },
+        {
+          "id": "2026K-3",
+          "count": 0
+        },
+        {
+          "id": "431-3",
           "count": 0
         },
         {
@@ -735,19 +1195,27 @@
         {
           "id": "430-3",
           "count": 0
+        },
+        {
+          "id": "430-2",
+          "count": 0
         }
       ],
       "members": [
         {
-          "name": "최종오",
-          "count": 3
-        },
-        {
-          "name": "박수형",
+          "name": "전용태",
           "count": 2
         },
         {
-          "name": "전용태",
+          "name": "장연국",
+          "count": 2
+        },
+        {
+          "name": "김우민",
+          "count": 2
+        },
+        {
+          "name": "임종명",
           "count": 1
         }
       ]
@@ -759,7 +1227,7 @@
       "group": "교육국",
       "answerCount": 20,
       "mentionCount": 1,
-      "ownedCount": 18,
+      "ownedCount": 20,
       "meetings": [
         {
           "id": "431-2",
@@ -768,6 +1236,10 @@
         {
           "id": "430-2",
           "count": 5
+        },
+        {
+          "id": "2026K-3",
+          "count": 0
         },
         {
           "id": "432-1",
@@ -802,7 +1274,7 @@
       ]
     },
     {
-      "name": "익산교육지원청",
+      "name": "남원교육지원청",
       "kind": "교육지원청",
       "bureau": null,
       "group": "교육지원청",
@@ -811,29 +1283,33 @@
       "ownedCount": 0,
       "meetings": [
         {
-          "id": "431-3",
-          "count": 11
+          "id": "2026K-3",
+          "count": 16
         },
         {
           "id": "430-4",
-          "count": 9
+          "count": 4
         }
       ],
       "members": [
         {
-          "name": "한정수",
-          "count": 1
+          "name": "임종명",
+          "count": 3
         },
         {
-          "name": "박수형",
-          "count": 1
-        },
-        {
-          "name": "전용태",
+          "name": "이병도",
           "count": 1
         },
         {
           "name": "최종오",
+          "count": 1
+        },
+        {
+          "name": "장연국",
+          "count": 1
+        },
+        {
+          "name": "전용태",
           "count": 1
         }
       ]
@@ -845,7 +1321,7 @@
       "group": "교육국",
       "answerCount": 18,
       "mentionCount": 3,
-      "ownedCount": 15,
+      "ownedCount": 19,
       "meetings": [
         {
           "id": "430-2",
@@ -860,6 +1336,10 @@
           "count": 0
         },
         {
+          "id": "2026K-3",
+          "count": 0
+        },
+        {
           "id": "431-4",
           "count": 0
         },
@@ -888,44 +1368,11 @@
       ]
     },
     {
-      "name": "미래교육연구원",
-      "kind": "직속기관",
-      "bureau": null,
-      "group": "직속기관",
-      "answerCount": 17,
-      "mentionCount": 0,
-      "ownedCount": 0,
-      "meetings": [
-        {
-          "id": "430-3",
-          "count": 17
-        }
-      ],
-      "members": [
-        {
-          "name": "박수형",
-          "count": 1
-        },
-        {
-          "name": "임종명",
-          "count": 1
-        },
-        {
-          "name": "김우민",
-          "count": 1
-        },
-        {
-          "name": "김남규",
-          "count": 1
-        }
-      ]
-    },
-    {
       "name": "완주교육지원청",
       "kind": "교육지원청",
       "bureau": null,
       "group": "교육지원청",
-      "answerCount": 17,
+      "answerCount": 18,
       "mentionCount": 0,
       "ownedCount": 0,
       "meetings": [
@@ -936,19 +1383,23 @@
         {
           "id": "430-4",
           "count": 5
+        },
+        {
+          "id": "2026K-3",
+          "count": 1
         }
       ],
       "members": [
+        {
+          "name": "김남규",
+          "count": 2
+        },
         {
           "name": "최종오",
           "count": 1
         },
         {
           "name": "장연국",
-          "count": 1
-        },
-        {
-          "name": "김남규",
           "count": 1
         }
       ]
@@ -958,16 +1409,24 @@
       "kind": "본청",
       "bureau": null,
       "group": "교육감·부교육감 직속",
-      "answerCount": 16,
+      "answerCount": 17,
       "mentionCount": 2,
       "ownedCount": 0,
       "meetings": [
         {
           "id": "430-1",
           "count": 16
+        },
+        {
+          "id": "2026K-4",
+          "count": 1
         }
       ],
       "members": [
+        {
+          "name": "임종명",
+          "count": 1
+        },
         {
           "name": "최종오",
           "count": 1
@@ -1018,7 +1477,7 @@
       "group": "행정국",
       "answerCount": 14,
       "mentionCount": 3,
-      "ownedCount": 6,
+      "ownedCount": 9,
       "meetings": [
         {
           "id": "430-2",
@@ -1030,6 +1489,14 @@
         },
         {
           "id": "432-1",
+          "count": 0
+        },
+        {
+          "id": "2026K-3",
+          "count": 0
+        },
+        {
+          "id": "2026K-1",
           "count": 0
         },
         {
@@ -1078,56 +1545,6 @@
         {
           "name": "장연국",
           "count": 2
-        }
-      ]
-    },
-    {
-      "name": "익산학생교육문화관",
-      "kind": "직속기관",
-      "bureau": null,
-      "group": "직속기관",
-      "answerCount": 14,
-      "mentionCount": 0,
-      "ownedCount": 0,
-      "meetings": [
-        {
-          "id": "430-3",
-          "count": 14
-        }
-      ],
-      "members": [
-        {
-          "name": "최종오",
-          "count": 1
-        },
-        {
-          "name": "김우민",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "학교안전과",
-      "kind": "본청",
-      "bureau": "정책국",
-      "group": "정책국",
-      "answerCount": 13,
-      "mentionCount": 4,
-      "ownedCount": 0,
-      "meetings": [
-        {
-          "id": "430-1",
-          "count": 13
-        },
-        {
-          "id": "430-2",
-          "count": 0
-        }
-      ],
-      "members": [
-        {
-          "name": "이병도",
-          "count": 1
         }
       ]
     },
@@ -1217,7 +1634,7 @@
       "group": "교육국",
       "answerCount": 9,
       "mentionCount": 6,
-      "ownedCount": 16,
+      "ownedCount": 20,
       "meetings": [
         {
           "id": "431-4",
@@ -1233,6 +1650,18 @@
         },
         {
           "id": "431-2",
+          "count": 0
+        },
+        {
+          "id": "2026K-4",
+          "count": 0
+        },
+        {
+          "id": "2026K-3",
+          "count": 0
+        },
+        {
+          "id": "2026K-1",
           "count": 0
         },
         {
@@ -1269,8 +1698,8 @@
       "bureau": "교육국",
       "group": "교육국",
       "answerCount": 8,
-      "mentionCount": 4,
-      "ownedCount": 9,
+      "mentionCount": 5,
+      "ownedCount": 18,
       "meetings": [
         {
           "id": "431-2",
@@ -1279,6 +1708,10 @@
         {
           "id": "430-2",
           "count": 3
+        },
+        {
+          "id": "2026K-3",
+          "count": 0
         },
         {
           "id": "430-4",
@@ -1354,6 +1787,71 @@
       ]
     },
     {
+      "name": "교육협력과",
+      "kind": "본청",
+      "bureau": "정책국",
+      "group": "정책국",
+      "answerCount": 7,
+      "mentionCount": 3,
+      "ownedCount": 13,
+      "meetings": [
+        {
+          "id": "2026K-4",
+          "count": 7
+        },
+        {
+          "id": "2026K-1",
+          "count": 0
+        },
+        {
+          "id": "430-2",
+          "count": 0
+        },
+        {
+          "id": "430-1",
+          "count": 0
+        },
+        {
+          "id": "2026K-3",
+          "count": 0
+        },
+        {
+          "id": "432-1",
+          "count": 0
+        },
+        {
+          "id": "431-4",
+          "count": 0
+        },
+        {
+          "id": "431-3",
+          "count": 0
+        },
+        {
+          "id": "431-2",
+          "count": 0
+        },
+        {
+          "id": "431-1",
+          "count": 0
+        }
+      ],
+      "members": [
+        {
+          "name": "한정수",
+          "count": 1
+        },
+        {
+          "name": "김우민",
+          "count": 1
+        },
+        {
+          "name": "전용태",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "임실교육지원청",
       "kind": "교육지원청",
       "bureau": null,
@@ -1375,61 +1873,7 @@
       ]
     },
     {
-      "name": "학생해양수련원",
-      "kind": "직속기관",
-      "bureau": null,
-      "group": "직속기관",
-      "answerCount": 7,
-      "mentionCount": 0,
-      "ownedCount": 0,
-      "meetings": [
-        {
-          "id": "430-3",
-          "count": 7
-        }
-      ],
-      "members": [
-        {
-          "name": "장연국",
-          "count": 1
-        },
-        {
-          "name": "김우민",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "군산학생교육문화관",
-      "kind": "직속기관",
-      "bureau": null,
-      "group": "직속기관",
-      "answerCount": 5,
-      "mentionCount": 0,
-      "ownedCount": 0,
-      "meetings": [
-        {
-          "id": "430-3",
-          "count": 4
-        },
-        {
-          "id": "431-3",
-          "count": 1
-        }
-      ],
-      "members": [
-        {
-          "name": "한정수",
-          "count": 1
-        },
-        {
-          "name": "김우민",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "군산교육지원청",
+      "name": "김제교육지원청",
       "kind": "교육지원청",
       "bureau": null,
       "group": "교육지원청",
@@ -1438,34 +1882,17 @@
       "ownedCount": 0,
       "meetings": [
         {
-          "id": "431-3",
+          "id": "2026K-3",
           "count": 4
         }
       ],
       "members": [
         {
-          "name": "최종오",
+          "name": "전용태",
           "count": 1
-        }
-      ]
-    },
-    {
-      "name": "남원교육지원청",
-      "kind": "교육지원청",
-      "bureau": null,
-      "group": "교육지원청",
-      "answerCount": 4,
-      "mentionCount": 0,
-      "ownedCount": 0,
-      "meetings": [
+        },
         {
-          "id": "430-4",
-          "count": 4
-        }
-      ],
-      "members": [
-        {
-          "name": "임종명",
+          "name": "김남규",
           "count": 1
         }
       ]
@@ -1475,19 +1902,69 @@
       "kind": "의회",
       "bureau": null,
       "group": "전문위원",
-      "answerCount": 3,
+      "answerCount": 4,
       "mentionCount": 0,
       "ownedCount": 0,
       "meetings": [
         {
           "id": "431-1",
           "count": 3
+        },
+        {
+          "id": "2026K-3",
+          "count": 1
         }
       ],
       "members": [
         {
           "name": "한정수",
           "count": 2
+        },
+        {
+          "name": "이병도",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "장수교육지원청",
+      "kind": "교육지원청",
+      "bureau": null,
+      "group": "교육지원청",
+      "answerCount": 3,
+      "mentionCount": 0,
+      "ownedCount": 0,
+      "meetings": [
+        {
+          "id": "2026K-3",
+          "count": 3
+        }
+      ],
+      "members": [
+        {
+          "name": "전용태",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "진안교육지원청",
+      "kind": "교육지원청",
+      "bureau": null,
+      "group": "교육지원청",
+      "answerCount": 3,
+      "mentionCount": 0,
+      "ownedCount": 0,
+      "meetings": [
+        {
+          "id": "2026K-3",
+          "count": 3
+        }
+      ],
+      "members": [
+        {
+          "name": "김남규",
+          "count": 1
         }
       ]
     },
@@ -1539,12 +2016,20 @@
       "bureau": "행정국",
       "group": "행정국",
       "answerCount": 1,
-      "mentionCount": 6,
-      "ownedCount": 7,
+      "mentionCount": 9,
+      "ownedCount": 10,
       "meetings": [
         {
           "id": "430-2",
           "count": 1
+        },
+        {
+          "id": "2026K-4",
+          "count": 0
+        },
+        {
+          "id": "2026K-1",
+          "count": 0
         },
         {
           "id": "431-4",
@@ -1559,6 +2044,10 @@
           "count": 0
         },
         {
+          "id": "2026K-3",
+          "count": 0
+        },
+        {
           "id": "431-2",
           "count": 0
         },
@@ -1569,6 +2058,27 @@
         {
           "id": "430-1",
           "count": 0
+        }
+      ],
+      "members": [
+        {
+          "name": "장연국",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "도민안전실",
+      "kind": "본청",
+      "bureau": null,
+      "group": "도민안전실",
+      "answerCount": 1,
+      "mentionCount": 0,
+      "ownedCount": 0,
+      "meetings": [
+        {
+          "id": "2026K-3",
+          "count": 1
         }
       ],
       "members": [
@@ -1605,9 +2115,17 @@
       "bureau": "행정국",
       "group": "행정국",
       "answerCount": 0,
-      "mentionCount": 28,
+      "mentionCount": 30,
       "ownedCount": 0,
       "meetings": [
+        {
+          "id": "2026K-4",
+          "count": 0
+        },
+        {
+          "id": "2026K-1",
+          "count": 0
+        },
         {
           "id": "431-4",
           "count": 0
@@ -1645,9 +2163,13 @@
       "bureau": "행정국",
       "group": "행정국",
       "answerCount": 0,
-      "mentionCount": 9,
-      "ownedCount": 6,
+      "mentionCount": 10,
+      "ownedCount": 7,
       "meetings": [
+        {
+          "id": "2026K-4",
+          "count": 0
+        },
         {
           "id": "431-4",
           "count": 0
@@ -1662,6 +2184,10 @@
         },
         {
           "id": "430-2",
+          "count": 0
+        },
+        {
+          "id": "2026K-3",
           "count": 0
         },
         {
@@ -1682,7 +2208,7 @@
       "group": "행정국",
       "answerCount": 0,
       "mentionCount": 5,
-      "ownedCount": 5,
+      "ownedCount": 6,
       "meetings": [
         {
           "id": "431-3",
@@ -1697,91 +2223,15 @@
           "count": 0
         },
         {
+          "id": "2026K-1",
+          "count": 0
+        },
+        {
           "id": "431-2",
           "count": 0
         },
         {
           "id": "430-3",
-          "count": 0
-        }
-      ],
-      "members": []
-    },
-    {
-      "name": "정책기획과",
-      "kind": "본청",
-      "bureau": "정책국",
-      "group": "정책국",
-      "answerCount": 0,
-      "mentionCount": 4,
-      "ownedCount": 10,
-      "meetings": [
-        {
-          "id": "431-2",
-          "count": 0
-        },
-        {
-          "id": "430-1",
-          "count": 0
-        },
-        {
-          "id": "431-3",
-          "count": 0
-        },
-        {
-          "id": "431-1",
-          "count": 0
-        },
-        {
-          "id": "430-4",
-          "count": 0
-        },
-        {
-          "id": "430-3",
-          "count": 0
-        },
-        {
-          "id": "430-2",
-          "count": 0
-        }
-      ],
-      "members": []
-    },
-    {
-      "name": "교육협력과",
-      "kind": "본청",
-      "bureau": "정책국",
-      "group": "정책국",
-      "answerCount": 0,
-      "mentionCount": 2,
-      "ownedCount": 10,
-      "meetings": [
-        {
-          "id": "430-2",
-          "count": 0
-        },
-        {
-          "id": "430-1",
-          "count": 0
-        },
-        {
-          "id": "432-1",
-          "count": 0
-        },
-        {
-          "id": "431-4",
-          "count": 0
-        },
-        {
-          "id": "431-3",
-          "count": 0
-        },
-        {
-          "id": "431-2",
-          "count": 0
-        },
-        {
-          "id": "431-1",
           "count": 0
         }
       ],
@@ -1792,11 +2242,15 @@
     {
       "name": "전용태",
       "cmUid": 599,
-      "turnCount": 485,
+      "turnCount": 665,
       "meetings": [
         {
           "id": "431-3",
           "count": 77
+        },
+        {
+          "id": "2026K-1",
+          "count": 73
         },
         {
           "id": "431-2",
@@ -1813,6 +2267,14 @@
         {
           "id": "432-1",
           "count": 56
+        },
+        {
+          "id": "2026K-3",
+          "count": 55
+        },
+        {
+          "id": "2026K-4",
+          "count": 52
         },
         {
           "id": "430-1",
@@ -1842,10 +2304,14 @@
       "depts": [
         {
           "name": "교육국",
-          "count": 17
+          "count": 19
         },
         {
           "name": "행정국",
+          "count": 14
+        },
+        {
+          "name": "부교육감",
           "count": 13
         },
         {
@@ -1853,27 +2319,39 @@
           "count": 11
         },
         {
-          "name": "부교육감",
-          "count": 10
-        },
-        {
           "name": "전주교육지원청",
-          "count": 3
-        },
-        {
-          "name": "감사관실",
-          "count": 2
+          "count": 6
         },
         {
           "name": "교육연수원",
-          "count": 2
-        },
-        {
-          "name": "정읍교육지원청",
-          "count": 2
+          "count": 5
         },
         {
           "name": "과학교육원",
+          "count": 3
+        },
+        {
+          "name": "익산교육지원청",
+          "count": 3
+        },
+        {
+          "name": "정읍교육지원청",
+          "count": 3
+        },
+        {
+          "name": "정책기획과",
+          "count": 2
+        },
+        {
+          "name": "학교안전과",
+          "count": 2
+        },
+        {
+          "name": "예산과",
+          "count": 2
+        },
+        {
+          "name": "감사관실",
           "count": 2
         },
         {
@@ -1881,7 +2359,27 @@
           "count": 2
         },
         {
-          "name": "익산교육지원청",
+          "name": "교육협력과",
+          "count": 1
+        },
+        {
+          "name": "군산학생교육문화관",
+          "count": 1
+        },
+        {
+          "name": "남원교육지원청",
+          "count": 1
+        },
+        {
+          "name": "장수교육지원청",
+          "count": 1
+        },
+        {
+          "name": "김제교육지원청",
+          "count": 1
+        },
+        {
+          "name": "군산교육지원청",
           "count": 1
         },
         {
@@ -1899,9 +2397,166 @@
       ]
     },
     {
+      "name": "장연국",
+      "cmUid": 571,
+      "turnCount": 578,
+      "meetings": [
+        {
+          "id": "2026K-3",
+          "count": 80
+        },
+        {
+          "id": "431-2",
+          "count": 71
+        },
+        {
+          "id": "431-1",
+          "count": 70
+        },
+        {
+          "id": "430-2",
+          "count": 63
+        },
+        {
+          "id": "431-3",
+          "count": 58
+        },
+        {
+          "id": "2026K-1",
+          "count": 57
+        },
+        {
+          "id": "430-3",
+          "count": 56
+        },
+        {
+          "id": "2026K-4",
+          "count": 38
+        },
+        {
+          "id": "430-4",
+          "count": 35
+        },
+        {
+          "id": "432-1",
+          "count": 32
+        },
+        {
+          "id": "430-1",
+          "count": 16
+        },
+        {
+          "id": "431-4",
+          "count": 2
+        }
+      ],
+      "depts": [
+        {
+          "name": "행정국",
+          "count": 12
+        },
+        {
+          "name": "교육국",
+          "count": 10
+        },
+        {
+          "name": "정책국",
+          "count": 9
+        },
+        {
+          "name": "부교육감",
+          "count": 6
+        },
+        {
+          "name": "교원인사과",
+          "count": 4
+        },
+        {
+          "name": "예산과",
+          "count": 3
+        },
+        {
+          "name": "전주교육지원청",
+          "count": 3
+        },
+        {
+          "name": "정책기획과",
+          "count": 2
+        },
+        {
+          "name": "미래교육과",
+          "count": 2
+        },
+        {
+          "name": "학교안전과",
+          "count": 2
+        },
+        {
+          "name": "교육연수원",
+          "count": 2
+        },
+        {
+          "name": "전주학생교육문화관",
+          "count": 2
+        },
+        {
+          "name": "학생해양수련원",
+          "count": 2
+        },
+        {
+          "name": "과학교육원",
+          "count": 2
+        },
+        {
+          "name": "익산교육지원청",
+          "count": 2
+        },
+        {
+          "name": "감사관실",
+          "count": 2
+        },
+        {
+          "name": "정읍교육지원청",
+          "count": 2
+        },
+        {
+          "name": "무주교육지원청",
+          "count": 2
+        },
+        {
+          "name": "익산학생교육문화관",
+          "count": 1
+        },
+        {
+          "name": "도민안전실",
+          "count": 1
+        },
+        {
+          "name": "남원교육지원청",
+          "count": 1
+        },
+        {
+          "name": "완주교육지원청",
+          "count": 1
+        },
+        {
+          "name": "학생수련원",
+          "count": 1
+        },
+        {
+          "name": "유아교육진흥원",
+          "count": 1
+        },
+        {
+          "name": "시설과",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "한정수",
       "cmUid": 588,
-      "turnCount": 447,
+      "turnCount": 516,
       "meetings": [
         {
           "id": "431-2",
@@ -1932,8 +2587,20 @@
           "count": 42
         },
         {
+          "id": "2026K-1",
+          "count": 32
+        },
+        {
+          "id": "2026K-3",
+          "count": 22
+        },
+        {
           "id": "430-4",
           "count": 17
+        },
+        {
+          "id": "2026K-4",
+          "count": 15
         },
         {
           "id": "429-1",
@@ -1942,16 +2609,16 @@
       ],
       "depts": [
         {
-          "name": "교육국",
-          "count": 16
-        },
-        {
           "name": "행정국",
-          "count": 15
+          "count": 18
         },
         {
           "name": "부교육감",
-          "count": 15
+          "count": 17
+        },
+        {
+          "name": "교육국",
+          "count": 17
         },
         {
           "name": "정책국",
@@ -1959,11 +2626,19 @@
         },
         {
           "name": "예산과",
-          "count": 6
+          "count": 7
         },
         {
           "name": "전주교육지원청",
-          "count": 3
+          "count": 5
+        },
+        {
+          "name": "전주학생교육문화관",
+          "count": 2
+        },
+        {
+          "name": "익산교육지원청",
+          "count": 2
         },
         {
           "name": "전문위원",
@@ -1974,15 +2649,23 @@
           "count": 2
         },
         {
+          "name": "교육협력과",
+          "count": 1
+        },
+        {
+          "name": "학교안전과",
+          "count": 1
+        },
+        {
+          "name": "군산교육지원청",
+          "count": 1
+        },
+        {
           "name": "교육연수원",
           "count": 1
         },
         {
           "name": "군산학생교육문화관",
-          "count": 1
-        },
-        {
-          "name": "익산교육지원청",
           "count": 1
         },
         {
@@ -2000,126 +2683,17 @@
       ]
     },
     {
-      "name": "장연국",
-      "cmUid": 571,
-      "turnCount": 403,
-      "meetings": [
-        {
-          "id": "431-2",
-          "count": 71
-        },
-        {
-          "id": "431-1",
-          "count": 70
-        },
-        {
-          "id": "430-2",
-          "count": 63
-        },
-        {
-          "id": "431-3",
-          "count": 58
-        },
-        {
-          "id": "430-3",
-          "count": 56
-        },
-        {
-          "id": "430-4",
-          "count": 35
-        },
-        {
-          "id": "432-1",
-          "count": 32
-        },
-        {
-          "id": "430-1",
-          "count": 16
-        },
-        {
-          "id": "431-4",
-          "count": 2
-        }
-      ],
-      "depts": [
-        {
-          "name": "행정국",
-          "count": 9
-        },
-        {
-          "name": "정책국",
-          "count": 9
-        },
-        {
-          "name": "부교육감",
-          "count": 6
-        },
-        {
-          "name": "전주교육지원청",
-          "count": 3
-        },
-        {
-          "name": "교육국",
-          "count": 3
-        },
-        {
-          "name": "감사관실",
-          "count": 2
-        },
-        {
-          "name": "정읍교육지원청",
-          "count": 2
-        },
-        {
-          "name": "무주교육지원청",
-          "count": 2
-        },
-        {
-          "name": "예산과",
-          "count": 2
-        },
-        {
-          "name": "완주교육지원청",
-          "count": 1
-        },
-        {
-          "name": "교육연수원",
-          "count": 1
-        },
-        {
-          "name": "과학교육원",
-          "count": 1
-        },
-        {
-          "name": "학생해양수련원",
-          "count": 1
-        },
-        {
-          "name": "학생수련원",
-          "count": 1
-        },
-        {
-          "name": "유아교육진흥원",
-          "count": 1
-        },
-        {
-          "name": "전주학생교육문화관",
-          "count": 1
-        },
-        {
-          "name": "시설과",
-          "count": 1
-        }
-      ]
-    },
-    {
       "name": "이병도",
       "cmUid": 568,
-      "turnCount": 269,
+      "turnCount": 344,
       "meetings": [
         {
           "id": "430-1",
           "count": 94
+        },
+        {
+          "id": "2026K-3",
+          "count": 58
         },
         {
           "id": "430-3",
@@ -2146,29 +2720,65 @@
           "count": 19
         },
         {
+          "id": "2026K-4",
+          "count": 10
+        },
+        {
+          "id": "2026K-1",
+          "count": 7
+        },
+        {
           "id": "430-4",
           "count": 7
         }
       ],
       "depts": [
         {
-          "name": "교육국",
+          "name": "부교육감",
           "count": 5
         },
         {
-          "name": "부교육감",
-          "count": 4
+          "name": "교육국",
+          "count": 5
         },
         {
           "name": "정책국",
           "count": 3
         },
         {
-          "name": "민주시민교육과",
-          "count": 1
+          "name": "학교안전과",
+          "count": 2
+        },
+        {
+          "name": "군산학생교육문화관",
+          "count": 2
         },
         {
           "name": "전주교육지원청",
+          "count": 2
+        },
+        {
+          "name": "군산교육지원청",
+          "count": 2
+        },
+        {
+          "name": "과학교육원",
+          "count": 1
+        },
+        {
+          "name": "전문위원",
+          "count": 1
+        },
+        {
+          "name": "정읍교육지원청",
+          "count": 1
+        },
+        {
+          "name": "남원교육지원청",
+          "count": 1
+        },
+        {
+          "name": "민주시민교육과",
           "count": 1
         },
         {
@@ -2198,17 +2808,13 @@
         {
           "name": "대변인실",
           "count": 1
-        },
-        {
-          "name": "학교안전과",
-          "count": 1
         }
       ]
     },
     {
       "name": "최종오",
       "cmUid": 585,
-      "turnCount": 252,
+      "turnCount": 302,
       "meetings": [
         {
           "id": "431-2",
@@ -2231,8 +2837,16 @@
           "count": 33
         },
         {
+          "id": "2026K-3",
+          "count": 26
+        },
+        {
           "id": "432-1",
           "count": 16
+        },
+        {
+          "id": "2026K-4",
+          "count": 15
         },
         {
           "id": "431-1",
@@ -2245,12 +2859,28 @@
         {
           "id": "430-4",
           "count": 10
+        },
+        {
+          "id": "2026K-1",
+          "count": 9
         }
       ],
       "depts": [
         {
+          "name": "행정국",
+          "count": 7
+        },
+        {
           "name": "교육국",
           "count": 4
+        },
+        {
+          "name": "익산학생교육문화관",
+          "count": 3
+        },
+        {
+          "name": "군산교육지원청",
+          "count": 3
         },
         {
           "name": "정책국",
@@ -2261,7 +2891,7 @@
           "count": 3
         },
         {
-          "name": "행정국",
+          "name": "교육연수원",
           "count": 2
         },
         {
@@ -2269,7 +2899,15 @@
           "count": 2
         },
         {
-          "name": "군산교육지원청",
+          "name": "학교안전과",
+          "count": 1
+        },
+        {
+          "name": "전주학생교육문화관",
+          "count": 1
+        },
+        {
+          "name": "남원교육지원청",
           "count": 1
         },
         {
@@ -2289,15 +2927,7 @@
           "count": 1
         },
         {
-          "name": "교육연수원",
-          "count": 1
-        },
-        {
           "name": "과학교육원",
-          "count": 1
-        },
-        {
-          "name": "익산학생교육문화관",
           "count": 1
         },
         {
@@ -2317,7 +2947,7 @@
     {
       "name": "김우민",
       "cmUid": 584,
-      "turnCount": 191,
+      "turnCount": 219,
       "meetings": [
         {
           "id": "430-2",
@@ -2326,6 +2956,10 @@
         {
           "id": "430-1",
           "count": 24
+        },
+        {
+          "id": "2026K-4",
+          "count": 22
         },
         {
           "id": "430-3",
@@ -2348,6 +2982,10 @@
           "count": 10
         },
         {
+          "id": "2026K-1",
+          "count": 6
+        },
+        {
           "id": "432-1",
           "count": 3
         },
@@ -2362,12 +3000,16 @@
           "count": 7
         },
         {
+          "name": "교육국",
+          "count": 5
+        },
+        {
           "name": "부교육감",
           "count": 5
         },
         {
-          "name": "교육국",
-          "count": 4
+          "name": "정책기획과",
+          "count": 2
         },
         {
           "name": "정책국",
@@ -2376,6 +3018,18 @@
         {
           "name": "행정국",
           "count": 2
+        },
+        {
+          "name": "학교안전과",
+          "count": 1
+        },
+        {
+          "name": "미래교육과",
+          "count": 1
+        },
+        {
+          "name": "교육협력과",
+          "count": 1
         },
         {
           "name": "전주교육지원청",
@@ -2446,8 +3100,12 @@
     {
       "name": "김남규",
       "cmUid": 578,
-      "turnCount": 130,
+      "turnCount": 197,
       "meetings": [
+        {
+          "id": "2026K-3",
+          "count": 42
+        },
         {
           "id": "430-2",
           "count": 32
@@ -2455,6 +3113,10 @@
         {
           "id": "430-1",
           "count": 30
+        },
+        {
+          "id": "2026K-1",
+          "count": 15
         },
         {
           "id": "431-4",
@@ -2467,6 +3129,10 @@
         {
           "id": "430-4",
           "count": 14
+        },
+        {
+          "id": "2026K-4",
+          "count": 10
         },
         {
           "id": "431-2",
@@ -2484,22 +3150,42 @@
       "depts": [
         {
           "name": "교육국",
-          "count": 6
+          "count": 7
+        },
+        {
+          "name": "전주교육지원청",
+          "count": 3
         },
         {
           "name": "행정국",
           "count": 3
         },
         {
+          "name": "완주교육지원청",
+          "count": 2
+        },
+        {
+          "name": "부교육감",
+          "count": 2
+        },
+        {
           "name": "정책국",
           "count": 2
         },
         {
-          "name": "전주교육지원청",
+          "name": "미래교육과",
           "count": 1
         },
         {
-          "name": "완주교육지원청",
+          "name": "전주학생교육문화관",
+          "count": 1
+        },
+        {
+          "name": "김제교육지원청",
+          "count": 1
+        },
+        {
+          "name": "진안교육지원청",
           "count": 1
         },
         {
@@ -2523,8 +3209,12 @@
     {
       "name": "박수형",
       "cmUid": 607,
-      "turnCount": 121,
+      "turnCount": 175,
       "meetings": [
+        {
+          "id": "2026K-3",
+          "count": 30
+        },
         {
           "id": "430-1",
           "count": 27
@@ -2532,6 +3222,10 @@
         {
           "id": "431-2",
           "count": 26
+        },
+        {
+          "id": "2026K-4",
+          "count": 24
         },
         {
           "id": "430-2",
@@ -2572,6 +3266,18 @@
           "count": 5
         },
         {
+          "name": "미래교육과",
+          "count": 3
+        },
+        {
+          "name": "미래교육연구원",
+          "count": 3
+        },
+        {
+          "name": "전주교육지원청",
+          "count": 3
+        },
+        {
           "name": "행정국",
           "count": 3
         },
@@ -2584,12 +3290,12 @@
           "count": 3
         },
         {
-          "name": "전주교육지원청",
+          "name": "학교안전과",
           "count": 2
         },
         {
-          "name": "미래교육과",
-          "count": 2
+          "name": "교육연수원",
+          "count": 1
         },
         {
           "name": "정읍교육지원청",
@@ -2597,10 +3303,6 @@
         },
         {
           "name": "익산교육지원청",
-          "count": 1
-        },
-        {
-          "name": "미래교육연구원",
           "count": 1
         },
         {
@@ -2612,7 +3314,7 @@
     {
       "name": "임종명",
       "cmUid": 594,
-      "turnCount": 100,
+      "turnCount": 123,
       "meetings": [
         {
           "id": "431-2",
@@ -2631,6 +3333,10 @@
           "count": 15
         },
         {
+          "id": "2026K-1",
+          "count": 12
+        },
+        {
           "id": "431-3",
           "count": 11
         },
@@ -2641,16 +3347,32 @@
         {
           "id": "430-2",
           "count": 8
+        },
+        {
+          "id": "2026K-3",
+          "count": 6
+        },
+        {
+          "id": "2026K-4",
+          "count": 5
         }
       ],
       "depts": [
+        {
+          "name": "행정국",
+          "count": 6
+        },
         {
           "name": "정책국",
           "count": 5
         },
         {
-          "name": "행정국",
+          "name": "부교육감",
           "count": 4
+        },
+        {
+          "name": "남원교육지원청",
+          "count": 3
         },
         {
           "name": "교육국",
@@ -2669,15 +3391,19 @@
           "count": 2
         },
         {
+          "name": "대변인실",
+          "count": 1
+        },
+        {
+          "name": "정책기획과",
+          "count": 1
+        },
+        {
           "name": "전주교육지원청",
           "count": 1
         },
         {
           "name": "정읍교육지원청",
-          "count": 1
-        },
-        {
-          "name": "남원교육지원청",
           "count": 1
         },
         {
@@ -2690,10 +3416,6 @@
         },
         {
           "name": "남원학생교육문화관",
-          "count": 1
-        },
-        {
-          "name": "부교육감",
           "count": 1
         }
       ]
@@ -2986,5 +3708,5 @@
       "title": "1. 제13대 전북특별자치도의회 교육위원회 전반기 부위원장 선임의 건"
     }
   ],
-  "dialogCount": 285
+  "dialogCount": 377
 }
