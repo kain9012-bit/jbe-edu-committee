@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:19:15+00:00",
+  "updatedAt": "2026-12-22T02:36:17+00:00",
   "committee": "전북특별자치도의회 교육위원회",
   "meetings": [
     {
@@ -408,6 +408,48 @@
       "sentenceCount": 0,
       "members": [],
       "depts": [],
+      "agendaCount": 0,
+      "attachmentCount": 0
+    },
+    {
+      "id": "2026K-2",
+      "kind": "K",
+      "daesu": 13,
+      "session": 2026,
+      "sessionName": "제2026회 -",
+      "chasoo": 2,
+      "date": "2026-11-11",
+      "title": "제2026회 - 제2차 교육위원회 (행정사무감사)",
+      "vod": [],
+      "hasRecord": true,
+      "hasSummary": false,
+      "source": "record",
+      "recordStatus": "임시",
+      "publishedAt": "2026-12-21",
+      "viewerUrl": "https://r.jbstatecouncil.jeonbuk.kr/assem/viewer.do?cdUid=8780",
+      "turnCount": 907,
+      "sentenceCount": 1526,
+      "members": [
+        "진형석",
+        "전용태",
+        "최종오",
+        "한정수",
+        "김우민",
+        "임종명",
+        "이병도",
+        "김남규",
+        "박수형",
+        "장연국"
+      ],
+      "depts": [
+        "교육국",
+        "민주시민교육과",
+        "문예체건강과",
+        "전북교육인권센터",
+        "교원인사과",
+        "행정국",
+        "노사협력과"
+      ],
       "agendaCount": 0,
       "attachmentCount": 0
     },
