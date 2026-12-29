@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:50:28+00:00",
+  "updatedAt": "2026-12-29T03:33:08+00:00",
   "committee": "전북특별자치도의회 교육위원회",
   "meetings": [
     {
@@ -31,17 +31,42 @@
           "chapters": []
         }
       ],
-      "hasRecord": false,
+      "hasRecord": true,
       "hasSummary": false,
-      "source": null,
-      "recordStatus": null,
-      "publishedAt": null,
-      "viewerUrl": null,
-      "turnCount": 0,
-      "sentenceCount": 0,
-      "members": [],
-      "depts": [],
-      "agendaCount": 0,
+      "source": "record",
+      "recordStatus": "임시",
+      "publishedAt": "2026-12-29",
+      "viewerUrl": "https://r.jbstatecouncil.jeonbuk.kr/assem/viewer.do?cdUid=8803",
+      "turnCount": 522,
+      "sentenceCount": 940,
+      "members": [
+        "전용태",
+        "최종오",
+        "임종명",
+        "이병도",
+        "장연국",
+        "박수형",
+        "한정수",
+        "진형석",
+        "김우민"
+      ],
+      "depts": [
+        "전주교육지원청",
+        "군산교육지원청",
+        "정읍교육지원청",
+        "익산교육지원청",
+        "익산교육지원청행정지원과",
+        "남원교육지원청",
+        "김제교육지원청",
+        "완주교육지원청",
+        "부안교육지원청",
+        "고창교육지원청",
+        "임실교육지원청",
+        "장수교육지원청",
+        "순창교육지원청",
+        "진안교육지원청"
+      ],
+      "agendaCount": 6,
       "attachmentCount": 0
     },
     {
@@ -73,17 +98,37 @@
           "chapters": []
         }
       ],
-      "hasRecord": false,
+      "hasRecord": true,
       "hasSummary": false,
-      "source": null,
-      "recordStatus": null,
-      "publishedAt": null,
-      "viewerUrl": null,
-      "turnCount": 0,
-      "sentenceCount": 0,
-      "members": [],
-      "depts": [],
-      "agendaCount": 0,
+      "source": "record",
+      "recordStatus": "임시",
+      "publishedAt": "2026-12-29",
+      "viewerUrl": "https://r.jbstatecouncil.jeonbuk.kr/assem/viewer.do?cdUid=8806",
+      "turnCount": 336,
+      "sentenceCount": 620,
+      "members": [
+        "전용태",
+        "최종오",
+        "장연국",
+        "임종명",
+        "김우민",
+        "이병도",
+        "박수형",
+        "김남규",
+        "한정수"
+      ],
+      "depts": [
+        "전주학생교육문화관",
+        "익산학생교육문화관",
+        "부안학생교육문화관",
+        "김제학생교육문화관",
+        "군산학생교육문화관",
+        "교육연수원",
+        "과학교육원",
+        "미래교육연구원",
+        "학생수련원"
+      ],
+      "agendaCount": 2,
       "attachmentCount": 0
     },
     {
@@ -115,17 +160,39 @@
           "chapters": []
         }
       ],
-      "hasRecord": false,
+      "hasRecord": true,
       "hasSummary": false,
-      "source": null,
-      "recordStatus": null,
-      "publishedAt": null,
-      "viewerUrl": null,
-      "turnCount": 0,
-      "sentenceCount": 0,
-      "members": [],
-      "depts": [],
-      "agendaCount": 0,
+      "source": "record",
+      "recordStatus": "임시",
+      "publishedAt": "2026-12-29",
+      "viewerUrl": "https://r.jbstatecouncil.jeonbuk.kr/assem/viewer.do?cdUid=8789",
+      "turnCount": 952,
+      "sentenceCount": 1501,
+      "members": [
+        "전용태",
+        "최종오",
+        "김우민",
+        "임종명",
+        "이병도",
+        "장연국",
+        "한정수",
+        "박수형",
+        "김남규"
+      ],
+      "depts": [
+        "교육국",
+        "민주시민교육과",
+        "유초등특수교육과",
+        "문예체건강과",
+        "전북교육인권센터",
+        "중등교육과",
+        "교원인사과",
+        "창의인재교육과",
+        "행정국",
+        "시설과",
+        "감사관실"
+      ],
+      "agendaCount": 11,
       "attachmentCount": 0
     },
     {
@@ -157,17 +224,36 @@
           "chapters": []
         }
       ],
-      "hasRecord": false,
+      "hasRecord": true,
       "hasSummary": false,
-      "source": null,
-      "recordStatus": null,
-      "publishedAt": null,
-      "viewerUrl": null,
-      "turnCount": 0,
-      "sentenceCount": 0,
-      "members": [],
-      "depts": [],
-      "agendaCount": 0,
+      "source": "record",
+      "recordStatus": "임시",
+      "publishedAt": "2026-12-29",
+      "viewerUrl": "https://r.jbstatecouncil.jeonbuk.kr/assem/viewer.do?cdUid=8799",
+      "turnCount": 765,
+      "sentenceCount": 1349,
+      "members": [
+        "전용태",
+        "최종오",
+        "임종명",
+        "이병도",
+        "한정수",
+        "김우민",
+        "김남규",
+        "박수형",
+        "장연국"
+      ],
+      "depts": [
+        "부교육감",
+        "행정국",
+        "정책국",
+        "대변인실",
+        "예산과",
+        "교육협력과",
+        "미래교육과",
+        "학교안전과"
+      ],
+      "agendaCount": 5,
       "attachmentCount": 0
     },
     {
@@ -305,17 +391,26 @@
           "chapters": []
         }
       ],
-      "hasRecord": false,
+      "hasRecord": true,
       "hasSummary": false,
-      "source": null,
-      "recordStatus": null,
-      "publishedAt": null,
-      "viewerUrl": null,
-      "turnCount": 0,
-      "sentenceCount": 0,
-      "members": [],
-      "depts": [],
-      "agendaCount": 0,
+      "source": "record",
+      "recordStatus": "임시",
+      "publishedAt": "2026-12-29",
+      "viewerUrl": "https://r.jbstatecouncil.jeonbuk.kr/assem/viewer.do?cdUid=8794",
+      "turnCount": 32,
+      "sentenceCount": 189,
+      "members": [
+        "전용태",
+        "김남규",
+        "김우민",
+        "박수형"
+      ],
+      "depts": [
+        "행정국",
+        "교육국",
+        "학교안전과"
+      ],
+      "agendaCount": 8,
       "attachmentCount": 0
     },
     {
